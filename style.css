@@ -375,7 +375,14 @@ main {
   justify-self: end;
   animation: settle-in 700ms 120ms var(--ease) both;
 }
-
+.avatar-container {
+  width: 100%;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+}
 .avatar-container img {
   display: block;
   width: 100%;
