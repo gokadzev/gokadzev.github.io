@@ -316,6 +316,8 @@ button {
   filter: invert(1);
 }
 .mode-moon {
+  width: 20px;
+  height: 20px;
   display: none;
 }
 [data-mode-toggle][data-mode="dark"] .mode-sun {
