@@ -375,18 +375,8 @@ main {
   justify-self: end;
   animation: settle-in 700ms 120ms var(--ease) both;
 }
-.avatar-tonal {
-  width: 100%;
-  aspect-ratio: 1;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  padding: clamp(14px, 3vw, 22px);
-  border: 1px solid color-mix(in srgb, var(--outline) 60%, transparent);
-  border-radius: var(--radius-lg);
-  background: var(--surface-low);
-}
-.avatar-tonal img {
+
+.avatar-container img {
   display: block;
   width: 100%;
   height: auto;
