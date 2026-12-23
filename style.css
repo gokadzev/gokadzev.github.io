@@ -477,16 +477,6 @@ main {
 .button-outlined:hover {
   background: var(--subtle);
 }
-.button-filled .icon,
-.primary-cta .action-icon {
-  transition: transform 160ms var(--ease);
-}
-.button-filled:hover .icon {
-  transform: translateX(3px);
-}
-.primary-cta:hover .action-icon {
-  transform: translate(2px, -2px);
-}
 .hero-portrait {
   display: flex;
   flex-direction: column;
@@ -792,13 +782,10 @@ main {
   font-family: var(--mono);
   font-size: 0.75rem;
   font-weight: 700;
-  transition: transform 160ms var(--ease), box-shadow 160ms var(--ease);
 }
 .text-link:hover {
   background: var(--primary);
-  box-shadow: 2px 2px 0 var(--text);
   color: var(--on-primary);
-  transform: translate(-2px, -2px);
 }
 [class$="-dark"] .text-link:hover img {
   filter: brightness(0);
@@ -873,34 +860,6 @@ main {
   text-decoration-color: var(--mobile);
 }
 
-@keyframes enter-up {
-  from {
-    opacity: 0.4;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-@keyframes fade-in {
-  from {
-    opacity: 0.4;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@media (prefers-reduced-motion: no-preference) {
-  .hero,
-  .page-intro {
-    animation: enter-up 450ms var(--ease) backwards;
-  }
-  .project-card,
-  .about-panel {
-    animation: fade-in 400ms var(--ease) 80ms backwards;
-  }
-}
 @media (min-width: 981px) {
   .project-card:first-child,
   .project-card:last-child {
