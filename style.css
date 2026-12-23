@@ -860,6 +860,38 @@ main {
   text-decoration-color: var(--mobile);
 }
 
+@keyframes reveal-up {
+  from {
+    opacity: 0.35;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1,
+  .hero-lede,
+  .hero-actions,
+  .avatar-container,
+  .page-intro h1,
+  .page-intro > p:not(.eyebrow),
+  .project-content,
+  .about-panel {
+    animation: reveal-up 550ms var(--ease) backwards;
+  }
+  .hero-lede,
+  .page-intro > p:not(.eyebrow) {
+    animation-delay: 80ms;
+  }
+  .hero-actions,
+  .avatar-container {
+    animation-delay: 140ms;
+  }
+}
+
 @media (min-width: 981px) {
   .project-card:first-child,
   .project-card:last-child {
